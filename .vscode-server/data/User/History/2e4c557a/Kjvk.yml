@@ -1,0 +1,6 @@
+services:
+  nginx:
+   image: nginx:alpine
+   conteiner_name: nginx_proxy
+   ports:
+    

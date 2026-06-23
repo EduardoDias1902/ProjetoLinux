@@ -1,0 +1,35 @@
+2026-06-22 21:32:44.536 [info] Can't use the Electron fetcher in this environment.
+2026-06-22 21:32:44.536 [info] Using the Node fetch fetcher.
+2026-06-22 21:32:44.536 [info] Initializing Git extension service.
+2026-06-22 21:32:44.536 [info] Successfully activated the vscode.git extension.
+2026-06-22 21:32:44.536 [info] Enablement state of the vscode.git extension: true.
+2026-06-22 21:32:44.536 [info] Successfully registered Git commit message provider.
+2026-06-22 21:32:48.073 [error] Timed out waiting for authentication provider to register: Failed to get copilot token
+2026-06-22 21:32:48.075 [error] GitHub Copilot could not connect to server. Extension activation failed: "Timed out waiting for authentication provider to register"
+2026-06-22 21:32:48.075 [warning] [LanguageModelAccess] LanguageModel/Embeddings are not available without auth token
+2026-06-22 21:32:48.075 [error] Timed out waiting for authentication provider to register
+2026-06-22 21:32:48.075 [warning] [LanguageModelAccess] LanguageModel/Embeddings are not available without auth token
+2026-06-22 21:32:48.075 [error] Timed out waiting for authentication provider to register
+2026-06-22 21:32:48.075 [error] Error getting a session: Timed out waiting for authentication provider to register
+2026-06-22 21:32:48.075 [error] Error getting a session: Timed out waiting for authentication provider to register
+2026-06-22 21:32:48.075 [info] activationBlocker from 'languageModelAccess' took for 3253ms
+2026-06-22 21:47:53.166 [warning] [LanguageModelAccess] LanguageModel/Embeddings are not available without auth token
+2026-06-22 21:47:53.166 [error] Timed out waiting for authentication provider to register
+2026-06-22 22:02:59.602 [warning] [LanguageModelAccess] LanguageModel/Embeddings are not available without auth token
+2026-06-22 22:02:59.603 [error] Timed out waiting for authentication provider to register
+2026-06-22 22:18:05.341 [warning] [LanguageModelAccess] LanguageModel/Embeddings are not available without auth token
+2026-06-22 22:18:05.342 [error] Timed out waiting for authentication provider to register
+2026-06-22 22:33:10.826 [warning] [LanguageModelAccess] LanguageModel/Embeddings are not available without auth token
+2026-06-22 22:33:10.826 [error] Timed out waiting for authentication provider to register
+2026-06-22 22:48:16.406 [warning] [LanguageModelAccess] LanguageModel/Embeddings are not available without auth token
+2026-06-22 22:48:16.407 [error] Timed out waiting for authentication provider to register
+2026-06-22 23:03:21.419 [warning] [LanguageModelAccess] LanguageModel/Embeddings are not available without auth token
+2026-06-22 23:03:21.419 [error] Timed out waiting for authentication provider to register
+2026-06-22 23:18:26.469 [warning] [LanguageModelAccess] LanguageModel/Embeddings are not available without auth token
+2026-06-22 23:18:26.469 [error] Timed out waiting for authentication provider to register
+2026-06-22 23:33:31.498 [warning] [LanguageModelAccess] LanguageModel/Embeddings are not available without auth token
+2026-06-22 23:33:31.498 [error] Timed out waiting for authentication provider to register
+2026-06-22 23:48:36.696 [warning] [LanguageModelAccess] LanguageModel/Embeddings are not available without auth token
+2026-06-22 23:48:36.696 [error] Timed out waiting for authentication provider to register
+2026-06-23 00:03:41.984 [warning] [LanguageModelAccess] LanguageModel/Embeddings are not available without auth token
+2026-06-23 00:03:41.985 [error] Timed out waiting for authentication provider to register

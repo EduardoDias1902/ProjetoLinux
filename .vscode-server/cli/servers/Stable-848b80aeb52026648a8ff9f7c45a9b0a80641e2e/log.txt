@@ -1,0 +1,142 @@
+*
+* Visual Studio Code Server
+*
+* By using the software, you agree to
+* the Visual Studio Code Server License Terms (https://aka.ms/vscode-server-license) and
+* the Microsoft Privacy Statement (https://privacy.microsoft.com/en-US/privacystatement).
+*
+Server bound to /tmp/code-9579c229-0036-481b-a5bb-ae51be0ccabe
+Extension host agent listening on /tmp/code-9579c229-0036-481b-a5bb-ae51be0ccabe
+
+[21:14:19] 
+
+
+
+
+[21:14:19] Extension host agent started.
+[21:14:19] Started initializing default profile extensions in extensions installation folder. file:///home/usuario/.vscode-server/extensions
+[21:14:19] [<unknown>][dfe85428][ManagementConnection] New connection established.
+[21:14:19] [<unknown>][e113feac][ExtensionHostConnection] New connection established.
+[21:14:20] ComputeTargetPlatform: linux-x64
+[21:14:20] Completed initializing default profile extensions in extensions installation folder. file:///home/usuario/.vscode-server/extensions
+[21:14:20] [<unknown>][e113feac][ExtensionHostConnection] <4631> Launched Extension Host Process.
+[21:14:23] ComputeTargetPlatform: linux-x64
+[21:14:25] Downloaded extension to file:///home/usuario/.vscode-server/data/CachedExtensionVSIXs/6ea47a74-eef5-43b8-be93-615ddf73e3ba
+[21:14:25] Installing extension: github.copilot-chat {
+  isApplicationScoped: false,
+  profileLocation: _r {
+    scheme: 'file',
+    authority: '',
+    path: '/home/usuario/.vscode-server/extensions/extensions.json',
+    query: '',
+    fragment: '',
+    _formatted: 'file:///home/usuario/.vscode-server/extensions/extensions.json',
+    _fsPath: '/home/usuario/.vscode-server/extensions/extensions.json'
+  },
+  productVersion: { version: '1.100.2', date: '2025-05-14T21:47:40.416Z' }
+}
+[21:14:26] Getting Manifest... github.copilot
+[21:14:30] Installing extension: github.copilot {
+  isApplicationScoped: false,
+  profileLocation: _r {
+    scheme: 'file',
+    authority: '',
+    path: '/home/usuario/.vscode-server/extensions/extensions.json',
+    query: '',
+    fragment: '',
+    _formatted: 'file:///home/usuario/.vscode-server/extensions/extensions.json',
+    _fsPath: '/home/usuario/.vscode-server/extensions/extensions.json'
+  },
+  productVersion: { version: '1.100.2', date: '2025-05-14T21:47:40.416Z' },
+  pinned: false,
+  installGivenVersion: false,
+  context: { dependecyOrPackExtensionInstall: true }
+}
+[21:14:33] Extracted extension to file:///home/usuario/.vscode-server/extensions/github.copilot-chat-0.27.3: github.copilot-chat
+[21:14:33] Renamed to /home/usuario/.vscode-server/extensions/github.copilot-chat-0.27.3
+[21:14:34] Extension signature verification result for github.copilot: Success. Internal Code: 0. Executed: true. Duration: 1494ms.
+[21:14:34] Downloaded extension to file:///home/usuario/.vscode-server/data/CachedExtensionVSIXs/f03d6835-5e87-4080-8beb-267d16048679
+[21:14:34] Installing extension: github.copilot {
+  isApplicationScoped: false,
+  profileLocation: _r {
+    scheme: 'file',
+    authority: '',
+    path: '/home/usuario/.vscode-server/extensions/extensions.json',
+    query: '',
+    fragment: '',
+    _formatted: 'file:///home/usuario/.vscode-server/extensions/extensions.json',
+    _fsPath: '/home/usuario/.vscode-server/extensions/extensions.json'
+  },
+  productVersion: { version: '1.100.2', date: '2025-05-14T21:47:40.416Z' }
+}
+[21:14:35] Getting Manifest... github.copilot-chat
+[21:14:36] Extracted extension to file:///home/usuario/.vscode-server/extensions/github.copilot-1.372.0: github.copilot
+[21:14:36] Renamed to /home/usuario/.vscode-server/extensions/github.copilot-1.372.0
+[21:14:36] Extension installed successfully: github.copilot-chat file:///home/usuario/.vscode-server/extensions/extensions.json
+[21:14:36] Extension installed successfully: github.copilot file:///home/usuario/.vscode-server/extensions/extensions.json
+[21:14:36] Extracted extension to file:///home/usuario/.vscode-server/extensions/github.copilot-1.372.0: github.copilot
+[21:14:37] Rename failed because of ENOTEMPTY: directory not empty, rename '/home/usuario/.vscode-server/extensions/.1116904b-6596-46f9-bd78-da45088300c5' -> '/home/usuario/.vscode-server/extensions/github.copilot-1.372.0'. Deleted from extracted location _r {
+  scheme: 'file',
+  authority: '',
+  path: '/home/usuario/.vscode-server/extensions/.1116904b-6596-46f9-bd78-da45088300c5',
+  query: '',
+  fragment: '',
+  _formatted: null,
+  _fsPath: '/home/usuario/.vscode-server/extensions/.1116904b-6596-46f9-bd78-da45088300c5'
+}
+[21:14:37] Error while installing the extension github.copilot ENOTEMPTY: directory not empty, rename '/home/usuario/.vscode-server/extensions/.1116904b-6596-46f9-bd78-da45088300c5' -> '/home/usuario/.vscode-server/extensions/github.copilot-1.372.0' file:///home/usuario/.vscode-server/extensions/extensions.json
+[21:14:48] No ptyHost heartbeat after 6 seconds
+[21:15:00] No ptyHost heartbeat after 6 seconds
+[21:18:52] No ptyHost heartbeat after 6 seconds
+New EH opened, aborting shutdown
+[21:19:19] New EH opened, aborting shutdown
+[21:20:01] No ptyHost heartbeat after 6 seconds
+[21:21:11] No ptyHost heartbeat after 6 seconds
+[21:22:14] No ptyHost heartbeat after 6 seconds
+[21:22:20] No ptyHost heartbeat after 6 seconds
+[21:22:54] No ptyHost heartbeat after 6 seconds
+[21:24:14] No ptyHost heartbeat after 6 seconds
+[21:24:37] No ptyHost heartbeat after 6 seconds
+[21:24:54] No ptyHost heartbeat after 6 seconds
+[21:25:29] No ptyHost heartbeat after 6 seconds
+[21:28:01] No ptyHost heartbeat after 6 seconds
+[21:29:26] No ptyHost heartbeat after 6 seconds
+[21:32:07] No ptyHost heartbeat after 6 seconds
+[21:32:28] [<unknown>][dfe85428][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.
+[21:32:28] [<unknown>][e113feac][ExtensionHostConnection] <4631> Extension Host Process exited with code: 0, signal: null.
+Last EH closed, waiting before shutting down
+[21:32:28] Last EH closed, waiting before shutting down
+[21:32:36] [<unknown>][53d2bd3e][ManagementConnection] New connection established.
+[21:32:36] [<unknown>][8ab0cf54][ExtensionHostConnection] New connection established.
+[21:32:36] [<unknown>][8ab0cf54][ExtensionHostConnection] <4821> Launched Extension Host Process.
+rejected promise not handled within 1 second: CodeExpectedError: Could not find pty 2 on pty host
+stack trace: CodeExpectedError: Could not find pty 2 on pty host
+    at I.W (file:///home/usuario/.vscode-server/cli/servers/Stable-848b80aeb52026648a8ff9f7c45a9b0a80641e2e/server/out/vs/platform/terminal/node/ptyHostMain.js:46:6392)
+    at I.updateTitle (file:///home/usuario/.vscode-server/cli/servers/Stable-848b80aeb52026648a8ff9f7c45a9b0a80641e2e/server/out/vs/platform/terminal/node/ptyHostMain.js:46:1839)
+    at s.<computed> (file:///home/usuario/.vscode-server/cli/servers/Stable-848b80aeb52026648a8ff9f7c45a9b0a80641e2e/server/out/vs/platform/terminal/node/ptyHostMain.js:45:2962)
+    at Object.call (file:///home/usuario/.vscode-server/cli/servers/Stable-848b80aeb52026648a8ff9f7c45a9b0a80641e2e/server/out/vs/platform/terminal/node/ptyHostMain.js:28:4204)
+    at ul.s (file:///home/usuario/.vscode-server/cli/servers/Stable-848b80aeb52026648a8ff9f7c45a9b0a80641e2e/server/out/vs/platform/terminal/node/ptyHostMain.js:26:81207)
+    at ul.q (file:///home/usuario/.vscode-server/cli/servers/Stable-848b80aeb52026648a8ff9f7c45a9b0a80641e2e/server/out/vs/platform/terminal/node/ptyHostMain.js:26:80730)
+    at ps.value (file:///home/usuario/.vscode-server/cli/servers/Stable-848b80aeb52026648a8ff9f7c45a9b0a80641e2e/server/out/vs/platform/terminal/node/ptyHostMain.js:26:80132)
+    at C.B (file:///home/usuario/.vscode-server/cli/servers/Stable-848b80aeb52026648a8ff9f7c45a9b0a80641e2e/server/out/vs/platform/terminal/node/ptyHostMain.js:26:2373)
+    at C.fire (file:///home/usuario/.vscode-server/cli/servers/Stable-848b80aeb52026648a8ff9f7c45a9b0a80641e2e/server/out/vs/platform/terminal/node/ptyHostMain.js:26:2591)
+    at process.x (file:///home/usuario/.vscode-server/cli/servers/Stable-848b80aeb52026648a8ff9f7c45a9b0a80641e2e/server/out/vs/platform/terminal/node/ptyHostMain.js:24:29911)
+    at process.emit (node:events:524:28)
+    at emit (node:internal/child_process:950:14)
+    at process.processTicksAndRejections (node:internal/process/task_queues:83:21)
+[21:32:38] Error [CodeExpectedError]: Could not find pty 2 on pty host
+    at I.W (file:///home/usuario/.vscode-server/cli/servers/Stable-848b80aeb52026648a8ff9f7c45a9b0a80641e2e/server/out/vs/platform/terminal/node/ptyHostMain.js:46:6392)
+    at I.updateTitle (file:///home/usuario/.vscode-server/cli/servers/Stable-848b80aeb52026648a8ff9f7c45a9b0a80641e2e/server/out/vs/platform/terminal/node/ptyHostMain.js:46:1839)
+    at s.<computed> (file:///home/usuario/.vscode-server/cli/servers/Stable-848b80aeb52026648a8ff9f7c45a9b0a80641e2e/server/out/vs/platform/terminal/node/ptyHostMain.js:45:2962)
+    at Object.call (file:///home/usuario/.vscode-server/cli/servers/Stable-848b80aeb52026648a8ff9f7c45a9b0a80641e2e/server/out/vs/platform/terminal/node/ptyHostMain.js:28:4204)
+    at ul.s (file:///home/usuario/.vscode-server/cli/servers/Stable-848b80aeb52026648a8ff9f7c45a9b0a80641e2e/server/out/vs/platform/terminal/node/ptyHostMain.js:26:81207)
+    at ul.q (file:///home/usuario/.vscode-server/cli/servers/Stable-848b80aeb52026648a8ff9f7c45a9b0a80641e2e/server/out/vs/platform/terminal/node/ptyHostMain.js:26:80730)
+    at ps.value (file:///home/usuario/.vscode-server/cli/servers/Stable-848b80aeb52026648a8ff9f7c45a9b0a80641e2e/server/out/vs/platform/terminal/node/ptyHostMain.js:26:80132)
+    at C.B (file:///home/usuario/.vscode-server/cli/servers/Stable-848b80aeb52026648a8ff9f7c45a9b0a80641e2e/server/out/vs/platform/terminal/node/ptyHostMain.js:26:2373)
+    at C.fire (file:///home/usuario/.vscode-server/cli/servers/Stable-848b80aeb52026648a8ff9f7c45a9b0a80641e2e/server/out/vs/platform/terminal/node/ptyHostMain.js:26:2591)
+    at process.x (file:///home/usuario/.vscode-server/cli/servers/Stable-848b80aeb52026648a8ff9f7c45a9b0a80641e2e/server/out/vs/platform/terminal/node/ptyHostMain.js:24:29911)
+    at process.emit (node:events:524:28)
+    at emit (node:internal/child_process:950:14)
+    at process.processTicksAndRejections (node:internal/process/task_queues:83:21)
+[21:33:04] No ptyHost heartbeat after 6 seconds
+[21:35:01] No ptyHost heartbeat after 6 seconds

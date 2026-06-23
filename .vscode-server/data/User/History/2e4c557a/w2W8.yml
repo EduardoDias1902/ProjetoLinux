@@ -1,0 +1,10 @@
+services:
+  nginx:
+   image: nginx:alpine
+   conteiner_name: nginx_proxy
+   ports:
+    - "8181:80"
+  volumes:
+    - ./ProjetoLinux/nginx/nginx.conf:/etc/ProjetoLinux/nginx/nginx.conf:ro
+  networks:
+    - networkName

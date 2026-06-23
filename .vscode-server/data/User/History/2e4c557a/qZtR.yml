@@ -1,0 +1,21 @@
+services:
+  nginx:
+   image: nginx:alpine
+   conteiner_name: nginx_proxy
+   ports:
+    - "8181:80"
+  volumes:
+    - ./ProjetoLinux/nginx/nginx.conf:/etc/ProjetoLinux/nginx/nginx.conf:ro
+  networks:
+    public_network:
+      ipv4_address: 172.20.0.2
+
+networks:
+  public_network:
+    driver: bridge
+    ipam: 
+      config:
+        - subnet: 172.20.0.0/28
+
+
+

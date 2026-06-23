@@ -1,0 +1,195 @@
+2026-06-22 21:14:19.785 [info] 
+
+
+
+
+2026-06-22 21:14:19.797 [info] Extension host agent started.
+2026-06-22 21:14:19.856 [info] Started initializing default profile extensions in extensions installation folder. file:///home/usuario/.vscode-server/extensions
+2026-06-22 21:14:19.858 [info] [<unknown>][dfe85428][ManagementConnection] New connection established.
+2026-06-22 21:14:19.866 [info] [<unknown>][e113feac][ExtensionHostConnection] New connection established.
+2026-06-22 21:14:20.009 [info] ComputeTargetPlatform: linux-x64
+2026-06-22 21:14:20.456 [info] Completed initializing default profile extensions in extensions installation folder. file:///home/usuario/.vscode-server/extensions
+2026-06-22 21:14:20.632 [info] [<unknown>][e113feac][ExtensionHostConnection] <4631> Launched Extension Host Process.
+2026-06-22 21:14:23.423 [info] ComputeTargetPlatform: linux-x64
+2026-06-22 21:14:25.576 [info] Downloaded extension to file:///home/usuario/.vscode-server/data/CachedExtensionVSIXs/6ea47a74-eef5-43b8-be93-615ddf73e3ba
+2026-06-22 21:14:25.691 [info] Installing extension: github.copilot-chat {"isApplicationScoped":false,"profileLocation":{"$mid":1,"fsPath":"/home/usuario/.vscode-server/extensions/extensions.json","external":"file:///home/usuario/.vscode-server/extensions/extensions.json","path":"/home/usuario/.vscode-server/extensions/extensions.json","scheme":"file"},"productVersion":{"version":"1.100.2","date":"2025-05-14T21:47:40.416Z"}}
+2026-06-22 21:14:26.784 [info] Getting Manifest... github.copilot
+2026-06-22 21:14:30.560 [info] Installing extension: github.copilot {"isApplicationScoped":false,"profileLocation":{"$mid":1,"fsPath":"/home/usuario/.vscode-server/extensions/extensions.json","external":"file:///home/usuario/.vscode-server/extensions/extensions.json","path":"/home/usuario/.vscode-server/extensions/extensions.json","scheme":"file"},"productVersion":{"version":"1.100.2","date":"2025-05-14T21:47:40.416Z"},"pinned":false,"installGivenVersion":false,"context":{"dependecyOrPackExtensionInstall":true}}
+2026-06-22 21:14:33.723 [info] Extracted extension to file:///home/usuario/.vscode-server/extensions/github.copilot-chat-0.27.3: github.copilot-chat
+2026-06-22 21:14:33.738 [info] Renamed to /home/usuario/.vscode-server/extensions/github.copilot-chat-0.27.3
+2026-06-22 21:14:34.443 [info] Extension signature verification result for github.copilot: Success. Internal Code: 0. Executed: true. Duration: 1494ms.
+2026-06-22 21:14:34.676 [info] Downloaded extension to file:///home/usuario/.vscode-server/data/CachedExtensionVSIXs/f03d6835-5e87-4080-8beb-267d16048679
+2026-06-22 21:14:34.697 [info] Installing extension: github.copilot {"isApplicationScoped":false,"profileLocation":{"$mid":1,"fsPath":"/home/usuario/.vscode-server/extensions/extensions.json","external":"file:///home/usuario/.vscode-server/extensions/extensions.json","path":"/home/usuario/.vscode-server/extensions/extensions.json","scheme":"file"},"productVersion":{"version":"1.100.2","date":"2025-05-14T21:47:40.416Z"}}
+2026-06-22 21:14:35.253 [info] Getting Manifest... github.copilot-chat
+2026-06-22 21:14:36.098 [info] Extracted extension to file:///home/usuario/.vscode-server/extensions/github.copilot-1.372.0: github.copilot
+2026-06-22 21:14:36.115 [info] Renamed to /home/usuario/.vscode-server/extensions/github.copilot-1.372.0
+2026-06-22 21:14:36.134 [info] Extension installed successfully: github.copilot-chat file:///home/usuario/.vscode-server/extensions/extensions.json
+2026-06-22 21:14:36.134 [info] Extension installed successfully: github.copilot file:///home/usuario/.vscode-server/extensions/extensions.json
+2026-06-22 21:14:36.997 [info] Extracted extension to file:///home/usuario/.vscode-server/extensions/github.copilot-1.372.0: github.copilot
+2026-06-22 21:14:37.017 [info] Rename failed because of ENOTEMPTY: directory not empty, rename '/home/usuario/.vscode-server/extensions/.1116904b-6596-46f9-bd78-da45088300c5' -> '/home/usuario/.vscode-server/extensions/github.copilot-1.372.0'. Deleted from extracted location {"$mid":1,"fsPath":"/home/usuario/.vscode-server/extensions/.1116904b-6596-46f9-bd78-da45088300c5","path":"/home/usuario/.vscode-server/extensions/.1116904b-6596-46f9-bd78-da45088300c5","scheme":"file"}
+2026-06-22 21:14:37.030 [error] Error while installing the extension github.copilot ENOTEMPTY: directory not empty, rename '/home/usuario/.vscode-server/extensions/.1116904b-6596-46f9-bd78-da45088300c5' -> '/home/usuario/.vscode-server/extensions/github.copilot-1.372.0' file:///home/usuario/.vscode-server/extensions/extensions.json
+2026-06-22 21:14:48.564 [warning] No ptyHost heartbeat after 6 seconds
+2026-06-22 21:15:00.431 [warning] No ptyHost heartbeat after 6 seconds
+2026-06-22 21:18:52.923 [warning] No ptyHost heartbeat after 6 seconds
+2026-06-22 21:19:19.824 [info] New EH opened, aborting shutdown
+2026-06-22 21:20:01.186 [warning] No ptyHost heartbeat after 6 seconds
+2026-06-22 21:21:11.174 [warning] No ptyHost heartbeat after 6 seconds
+2026-06-22 21:22:14.824 [warning] No ptyHost heartbeat after 6 seconds
+2026-06-22 21:22:20.936 [warning] No ptyHost heartbeat after 6 seconds
+2026-06-22 21:22:54.109 [warning] No ptyHost heartbeat after 6 seconds
+2026-06-22 21:24:14.633 [warning] No ptyHost heartbeat after 6 seconds
+2026-06-22 21:24:37.442 [warning] No ptyHost heartbeat after 6 seconds
+2026-06-22 21:24:54.184 [warning] No ptyHost heartbeat after 6 seconds
+2026-06-22 21:25:29.823 [warning] No ptyHost heartbeat after 6 seconds
+2026-06-22 21:28:01.388 [warning] No ptyHost heartbeat after 6 seconds
+2026-06-22 21:29:26.958 [warning] No ptyHost heartbeat after 6 seconds
+2026-06-22 21:32:07.019 [warning] No ptyHost heartbeat after 6 seconds
+2026-06-22 21:32:28.070 [info] [<unknown>][dfe85428][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.
+2026-06-22 21:32:28.209 [info] [<unknown>][e113feac][ExtensionHostConnection] <4631> Extension Host Process exited with code: 0, signal: null.
+2026-06-22 21:32:28.210 [info] Last EH closed, waiting before shutting down
+2026-06-22 21:32:36.427 [info] [<unknown>][53d2bd3e][ManagementConnection] New connection established.
+2026-06-22 21:32:36.430 [info] [<unknown>][8ab0cf54][ExtensionHostConnection] New connection established.
+2026-06-22 21:32:36.440 [info] [<unknown>][8ab0cf54][ExtensionHostConnection] <4821> Launched Extension Host Process.
+2026-06-22 21:32:38.891 [error] CodeExpectedError: Could not find pty 2 on pty host
+    at I.W (file:///home/usuario/.vscode-server/cli/servers/Stable-848b80aeb52026648a8ff9f7c45a9b0a80641e2e/server/out/vs/platform/terminal/node/ptyHostMain.js:46:6392)
+    at I.updateTitle (file:///home/usuario/.vscode-server/cli/servers/Stable-848b80aeb52026648a8ff9f7c45a9b0a80641e2e/server/out/vs/platform/terminal/node/ptyHostMain.js:46:1839)
+    at s.<computed> (file:///home/usuario/.vscode-server/cli/servers/Stable-848b80aeb52026648a8ff9f7c45a9b0a80641e2e/server/out/vs/platform/terminal/node/ptyHostMain.js:45:2962)
+    at Object.call (file:///home/usuario/.vscode-server/cli/servers/Stable-848b80aeb52026648a8ff9f7c45a9b0a80641e2e/server/out/vs/platform/terminal/node/ptyHostMain.js:28:4204)
+    at ul.s (file:///home/usuario/.vscode-server/cli/servers/Stable-848b80aeb52026648a8ff9f7c45a9b0a80641e2e/server/out/vs/platform/terminal/node/ptyHostMain.js:26:81207)
+    at ul.q (file:///home/usuario/.vscode-server/cli/servers/Stable-848b80aeb52026648a8ff9f7c45a9b0a80641e2e/server/out/vs/platform/terminal/node/ptyHostMain.js:26:80730)
+    at ps.value (file:///home/usuario/.vscode-server/cli/servers/Stable-848b80aeb52026648a8ff9f7c45a9b0a80641e2e/server/out/vs/platform/terminal/node/ptyHostMain.js:26:80132)
+    at C.B (file:///home/usuario/.vscode-server/cli/servers/Stable-848b80aeb52026648a8ff9f7c45a9b0a80641e2e/server/out/vs/platform/terminal/node/ptyHostMain.js:26:2373)
+    at C.fire (file:///home/usuario/.vscode-server/cli/servers/Stable-848b80aeb52026648a8ff9f7c45a9b0a80641e2e/server/out/vs/platform/terminal/node/ptyHostMain.js:26:2591)
+    at process.x (file:///home/usuario/.vscode-server/cli/servers/Stable-848b80aeb52026648a8ff9f7c45a9b0a80641e2e/server/out/vs/platform/terminal/node/ptyHostMain.js:24:29911)
+    at process.emit (node:events:524:28)
+    at emit (node:internal/child_process:950:14)
+    at process.processTicksAndRejections (node:internal/process/task_queues:83:21)
+2026-06-22 21:33:04.280 [warning] No ptyHost heartbeat after 6 seconds
+2026-06-22 21:35:01.867 [warning] No ptyHost heartbeat after 6 seconds
+2026-06-22 21:37:11.981 [warning] No ptyHost heartbeat after 6 seconds
+2026-06-22 21:37:11.987 [error] Error: Unexpected SIGPIPE
+    at process.<anonymous> (file:///home/usuario/.vscode-server/cli/servers/Stable-848b80aeb52026648a8ff9f7c45a9b0a80641e2e/server/out/server-main.js:190:1060)
+    at process.emit (node:events:536:35)
+2026-06-22 21:37:28.481 [info] New EH opened, aborting shutdown
+2026-06-22 21:38:46.503 [warning] No ptyHost heartbeat after 6 seconds
+2026-06-22 21:39:41.937 [warning] No ptyHost heartbeat after 6 seconds
+2026-06-22 21:40:05.782 [warning] No ptyHost heartbeat after 6 seconds
+2026-06-22 21:41:00.284 [warning] No ptyHost heartbeat after 6 seconds
+2026-06-22 21:41:18.422 [warning] No ptyHost heartbeat after 6 seconds
+2026-06-22 21:41:30.183 [warning] No ptyHost heartbeat after 6 seconds
+2026-06-22 21:43:08.624 [warning] No ptyHost heartbeat after 6 seconds
+2026-06-22 21:43:20.494 [warning] No ptyHost heartbeat after 6 seconds
+2026-06-22 21:43:48.863 [warning] No ptyHost heartbeat after 6 seconds
+2026-06-22 21:44:06.103 [warning] No ptyHost heartbeat after 6 seconds
+2026-06-22 21:45:01.830 [warning] No ptyHost heartbeat after 6 seconds
+2026-06-22 21:45:47.203 [warning] No ptyHost heartbeat after 6 seconds
+2026-06-22 21:47:30.439 [warning] No ptyHost heartbeat after 6 seconds
+2026-06-22 21:47:59.871 [warning] No ptyHost heartbeat after 6 seconds
+2026-06-22 22:01:27.156 [warning] No ptyHost heartbeat after 6 seconds
+2026-06-22 22:02:35.170 [warning] No ptyHost heartbeat after 6 seconds
+2026-06-22 22:02:47.378 [warning] No ptyHost heartbeat after 6 seconds
+2026-06-22 22:02:54.637 [warning] No ptyHost heartbeat after 6 seconds
+2026-06-22 22:03:01.374 [warning] No ptyHost heartbeat after 6 seconds
+2026-06-22 22:03:31.381 [warning] No ptyHost heartbeat after 6 seconds
+2026-06-22 22:03:43.815 [warning] No ptyHost heartbeat after 6 seconds
+2026-06-22 22:03:56.372 [warning] No ptyHost heartbeat after 6 seconds
+2026-06-22 22:04:03.693 [warning] No ptyHost heartbeat after 6 seconds
+2026-06-22 22:04:21.580 [warning] No ptyHost heartbeat after 6 seconds
+2026-06-22 22:04:43.809 [warning] No ptyHost heartbeat after 6 seconds
+2026-06-22 22:04:48.836 [error] No ptyHost heartbeat after 12 seconds
+2026-06-22 22:05:34.983 [warning] No ptyHost heartbeat after 6 seconds
+2026-06-22 22:05:42.931 [warning] No ptyHost heartbeat after 6 seconds
+2026-06-22 22:05:49.003 [warning] No ptyHost heartbeat after 6 seconds
+2026-06-22 22:05:55.654 [warning] No ptyHost heartbeat after 6 seconds
+2026-06-22 22:06:13.745 [warning] No ptyHost heartbeat after 6 seconds
+2026-06-22 22:06:31.072 [warning] No ptyHost heartbeat after 6 seconds
+2026-06-22 22:06:43.226 [warning] No ptyHost heartbeat after 6 seconds
+2026-06-22 22:07:03.613 [warning] No ptyHost heartbeat after 6 seconds
+2026-06-22 22:08:08.801 [warning] No ptyHost heartbeat after 6 seconds
+2026-06-22 22:08:16.375 [warning] No ptyHost heartbeat after 6 seconds
+2026-06-22 22:08:28.272 [warning] No ptyHost heartbeat after 6 seconds
+2026-06-22 22:08:41.657 [warning] No ptyHost heartbeat after 6 seconds
+2026-06-22 22:08:54.817 [warning] No ptyHost heartbeat after 6 seconds
+2026-06-22 22:11:21.376 [warning] No ptyHost heartbeat after 6 seconds
+2026-06-22 22:12:04.684 [info] Getting Manifest... github.copilot
+2026-06-22 22:12:04.684 [info] Getting Manifest... github.copilot-chat
+2026-06-22 22:12:08.738 [info] Installing extension: github.copilot {"productVersion":{"version":"1.124.2","date":"2026-06-12T00:34:25.205Z"},"pinned":false,"operation":3,"isApplicationScoped":false,"donotVerifySignature":false,"context":{"clientTargetPlatform":"win32-x64"},"profileLocation":{"$mid":1,"fsPath":"/home/usuario/.vscode-server/extensions/extensions.json","external":"file:///home/usuario/.vscode-server/extensions/extensions.json","path":"/home/usuario/.vscode-server/extensions/extensions.json","scheme":"file"}}
+2026-06-22 22:12:08.927 [info] Installing extension: github.copilot-chat {"productVersion":{"version":"1.124.2","date":"2026-06-12T00:34:25.205Z"},"pinned":false,"operation":3,"isApplicationScoped":false,"donotVerifySignature":false,"context":{"clientTargetPlatform":"win32-x64"},"profileLocation":{"$mid":1,"fsPath":"/home/usuario/.vscode-server/extensions/extensions.json","external":"file:///home/usuario/.vscode-server/extensions/extensions.json","path":"/home/usuario/.vscode-server/extensions/extensions.json","scheme":"file"}}
+2026-06-22 22:12:09.043 [info] Getting Manifest... github.copilot-chat
+2026-06-22 22:12:13.586 [info] Extension signature verification result for github.copilot: Success. Internal Code: 0. Executed: true. Duration: 876ms.
+2026-06-22 22:12:14.358 [info] Extension signature verification result for github.copilot-chat: Success. Internal Code: 0. Executed: true. Duration: 895ms.
+2026-06-22 22:12:18.063 [info] Extracted extension to file:///home/usuario/.vscode-server/extensions/github.copilot-1.388.0: github.copilot
+2026-06-22 22:12:18.149 [info] Renamed to /home/usuario/.vscode-server/extensions/github.copilot-1.388.0
+2026-06-22 22:12:18.163 [error] [/home/usuario/.vscode-server/extensions/github.copilot-1.388.0]: Extension is not compatible with Code 1.100.2. Extension requires: ^1.103.0.
+2026-06-22 22:12:18.196 [error] [/home/usuario/.vscode-server/extensions/github.copilot-1.388.0]: Extension is not compatible with Code 1.100.2. Extension requires: ^1.103.0.
+2026-06-22 22:12:18.202 [error] Error while installing the extension github.copilot Cannot read the extension from /home/usuario/.vscode-server/extensions/github.copilot-1.388.0 file:///home/usuario/.vscode-server/extensions/extensions.json
+2026-06-22 22:12:19.930 [info] Extracted extension to file:///home/usuario/.vscode-server/extensions/github.copilot-chat-0.48.1: github.copilot-chat
+2026-06-22 22:12:19.952 [info] Renamed to /home/usuario/.vscode-server/extensions/github.copilot-chat-0.48.1
+2026-06-22 22:12:19.961 [error] [/home/usuario/.vscode-server/extensions/github.copilot-chat-0.48.1]: Extension is not compatible with Code 1.100.2. Extension requires: ^1.120.0.
+2026-06-22 22:12:19.981 [error] [/home/usuario/.vscode-server/extensions/github.copilot-1.388.0]: Extension is not compatible with Code 1.100.2. Extension requires: ^1.103.0.
+2026-06-22 22:12:19.983 [error] [/home/usuario/.vscode-server/extensions/github.copilot-chat-0.48.1]: Extension is not compatible with Code 1.100.2. Extension requires: ^1.120.0.
+2026-06-22 22:12:19.985 [error] Error while installing the extension github.copilot-chat Cannot read the extension from /home/usuario/.vscode-server/extensions/github.copilot-chat-0.48.1 file:///home/usuario/.vscode-server/extensions/extensions.json
+2026-06-22 22:13:39.048 [warning] No ptyHost heartbeat after 6 seconds
+2026-06-22 22:14:06.377 [warning] No ptyHost heartbeat after 6 seconds
+2026-06-22 22:14:24.321 [warning] No ptyHost heartbeat after 6 seconds
+2026-06-22 22:14:57.455 [warning] No ptyHost heartbeat after 6 seconds
+2026-06-22 22:15:41.388 [warning] No ptyHost heartbeat after 6 seconds
+2026-06-22 22:15:59.010 [warning] No ptyHost heartbeat after 6 seconds
+2026-06-22 22:16:16.094 [warning] No ptyHost heartbeat after 6 seconds
+2026-06-22 22:17:19.986 [warning] No ptyHost heartbeat after 6 seconds
+2026-06-22 22:18:51.378 [warning] No ptyHost heartbeat after 6 seconds
+2026-06-22 22:20:13.083 [warning] No ptyHost heartbeat after 6 seconds
+2026-06-22 22:21:10.214 [warning] No ptyHost heartbeat after 6 seconds
+2026-06-22 22:21:16.232 [warning] No ptyHost heartbeat after 6 seconds
+2026-06-22 22:22:25.684 [warning] No ptyHost heartbeat after 6 seconds
+2026-06-22 22:22:31.748 [warning] No ptyHost heartbeat after 6 seconds
+2026-06-22 22:22:59.861 [warning] No ptyHost heartbeat after 6 seconds
+2026-06-22 22:23:07.969 [warning] No ptyHost heartbeat after 6 seconds
+2026-06-22 22:23:51.441 [warning] No ptyHost heartbeat after 6 seconds
+2026-06-22 22:24:13.997 [warning] No ptyHost heartbeat after 6 seconds
+2026-06-22 22:25:14.684 [warning] No ptyHost heartbeat after 6 seconds
+2026-06-22 22:25:42.009 [warning] No ptyHost heartbeat after 6 seconds
+2026-06-22 22:26:57.911 [warning] No ptyHost heartbeat after 6 seconds
+2026-06-22 22:54:50.675 [warning] No ptyHost heartbeat after 6 seconds
+2026-06-22 23:04:49.976 [error] Error: connect ECONNREFUSED 127.0.0.1:8181
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1611:16)
+2026-06-22 23:04:49.978 [error] Error: connect ECONNREFUSED 127.0.0.1:8181
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1611:16)
+2026-06-22 23:04:49.978 [error] Error: connect ECONNREFUSED 127.0.0.1:8181
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1611:16)
+2026-06-22 23:11:36.650 [info] Getting Manifest... github.copilot
+2026-06-22 23:11:36.650 [info] Getting Manifest... github.copilot-chat
+2026-06-22 23:11:40.689 [info] Installing extension: github.copilot {"productVersion":{"version":"1.125.1","date":"2026-06-19T08:53:41.685Z"},"pinned":false,"operation":3,"isApplicationScoped":false,"donotVerifySignature":false,"context":{"clientTargetPlatform":"win32-x64"},"profileLocation":{"$mid":1,"fsPath":"/home/usuario/.vscode-server/extensions/extensions.json","external":"file:///home/usuario/.vscode-server/extensions/extensions.json","path":"/home/usuario/.vscode-server/extensions/extensions.json","scheme":"file"}}
+2026-06-22 23:11:40.761 [info] Installing extension: github.copilot-chat {"productVersion":{"version":"1.125.1","date":"2026-06-19T08:53:41.685Z"},"pinned":false,"operation":3,"isApplicationScoped":false,"donotVerifySignature":false,"context":{"clientTargetPlatform":"win32-x64"},"profileLocation":{"$mid":1,"fsPath":"/home/usuario/.vscode-server/extensions/extensions.json","external":"file:///home/usuario/.vscode-server/extensions/extensions.json","path":"/home/usuario/.vscode-server/extensions/extensions.json","scheme":"file"}}
+2026-06-22 23:11:40.817 [error] [/home/usuario/.vscode-server/extensions/github.copilot-1.388.0]: Extension is not compatible with Code 1.100.2. Extension requires: ^1.103.0.
+2026-06-22 23:11:40.825 [error] [/home/usuario/.vscode-server/extensions/github.copilot-chat-0.48.1]: Extension is not compatible with Code 1.100.2. Extension requires: ^1.120.0.
+2026-06-22 23:11:40.826 [error] Error while installing the extension github.copilot-chat Cannot read the extension from /home/usuario/.vscode-server/extensions/github.copilot-chat-0.48.1 file:///home/usuario/.vscode-server/extensions/extensions.json
+2026-06-22 23:11:41.007 [info] Getting Manifest... github.copilot-chat
+2026-06-22 23:11:41.107 [error] [/home/usuario/.vscode-server/extensions/github.copilot-1.388.0]: Extension is not compatible with Code 1.100.2. Extension requires: ^1.103.0.
+2026-06-22 23:11:41.111 [error] [/home/usuario/.vscode-server/extensions/github.copilot-chat-0.48.1]: Extension is not compatible with Code 1.100.2. Extension requires: ^1.120.0.
+2026-06-22 23:11:41.112 [error] Error while installing the extension github.copilot Cannot read the extension from /home/usuario/.vscode-server/extensions/github.copilot-1.388.0 file:///home/usuario/.vscode-server/extensions/extensions.json
+2026-06-22 23:41:04.888 [error] Error: connect ECONNREFUSED 127.0.0.1:8181
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1611:16)
+2026-06-22 23:41:04.889 [error] Error: connect ECONNREFUSED 127.0.0.1:8181
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1611:16)
+2026-06-22 23:41:05.131 [error] Error: connect ECONNREFUSED 127.0.0.1:8181
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1611:16)
+2026-06-22 23:45:57.597 [error] Error: connect ECONNREFUSED 127.0.0.1:3000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1611:16)
+2026-06-22 23:45:57.598 [error] Error: connect ECONNREFUSED 127.0.0.1:3000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1611:16)
+2026-06-22 23:45:58.225 [error] Error: connect ECONNREFUSED 127.0.0.1:3000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1611:16)
+2026-06-22 23:46:47.959 [warning] No ptyHost heartbeat after 6 seconds
+2026-06-22 23:48:00.418 [error] Error: connect ECONNREFUSED 127.0.0.1:3000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1611:16)
+2026-06-22 23:48:00.418 [error] Error: connect ECONNREFUSED 127.0.0.1:3000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1611:16)
+2026-06-22 23:48:00.499 [error] Error: connect ECONNREFUSED 127.0.0.1:3000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1611:16)
+2026-06-22 23:49:25.396 [error] Error: connect ECONNREFUSED 127.0.0.1:3000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1611:16)
+2026-06-22 23:49:25.430 [error] Error: connect ECONNREFUSED 127.0.0.1:3000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1611:16)
+2026-06-22 23:49:26.079 [error] Error: connect ECONNREFUSED 127.0.0.1:3000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1611:16)

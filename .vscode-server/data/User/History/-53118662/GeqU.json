@@ -1,0 +1,10 @@
+{
+    "files.autoSave": "afterDelay",
+    "git.autofetch": true,
+    "github.copilot.advanced": {
+        "authProvider": "github-enterprise"
+    },
+    "remote.SSH.remotePlatform": {
+        "10.129.225.72": "linux"
+    }
+}

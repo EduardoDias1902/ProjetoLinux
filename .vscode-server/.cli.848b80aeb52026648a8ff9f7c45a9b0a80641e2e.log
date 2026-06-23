@@ -1,0 +1,4 @@
+Listening on 127.0.0.1:41595
+[2026-06-22 21:32:36] info Disposed of connection to running server.
+[2026-06-22 21:32:36] info Checking /home/usuario/.vscode-server/cli/servers/Stable-848b80aeb52026648a8ff9f7c45a9b0a80641e2e/log.txt and /home/usuario/.vscode-server/cli/servers/Stable-848b80aeb52026648a8ff9f7c45a9b0a80641e2e/pid.txt for a running server...
+[2026-06-22 21:32:36] info Found running server (pid=4588)
