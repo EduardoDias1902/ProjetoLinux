@@ -17,3 +17,45 @@
     at TLSWrap.onStreamRead (node:internal/stream_base_commons:218:20)
 2026-06-22 22:57:46.478 [info] ExtensionService#_doActivateExtension vscode.tunnel-forwarding, startup: false, activationEvent: 'onTunnel'
 2026-06-22 22:59:12.986 [info] ExtensionService#_doActivateExtension vscode.typescript-language-features, startup: false, activationEvent: 'onLanguage:javascript'
+2026-06-23 00:11:30.572 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2037
+2026-06-23 00:11:30.650 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2037
+2026-06-23 00:11:33.264 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2037
+2026-06-23 00:11:38.994 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2037
+2026-06-23 00:11:44.050 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2037
+2026-06-23 00:11:49.104 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2037
+2026-06-23 00:11:54.198 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2037
+2026-06-23 00:11:59.246 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2037
+2026-06-23 00:12:04.310 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2037
+2026-06-23 00:12:09.432 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2037
+2026-06-23 00:12:14.482 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2037
+2026-06-23 00:12:19.842 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2037
+2026-06-23 00:12:24.954 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2037
+2026-06-23 00:12:30.008 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2037
+2026-06-23 00:12:34.611 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2037
+2026-06-23 00:12:37.364 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2037
+2026-06-23 00:12:42.526 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2037
+2026-06-23 00:12:45.547 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2037
+2026-06-23 00:12:47.659 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2037
+2026-06-23 00:12:52.757 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2037
+2026-06-23 00:12:58.058 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2037
+2026-06-23 00:13:03.948 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2037
+2026-06-23 00:13:09.026 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2037
+2026-06-23 00:13:14.099 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2037
+2026-06-23 00:13:19.177 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2037
+2026-06-23 00:13:24.287 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2037
+2026-06-23 00:13:29.546 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2037
+2026-06-23 00:13:34.593 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2037
+2026-06-23 00:13:39.678 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2037
+2026-06-23 00:13:44.756 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2037
+2026-06-23 00:13:49.833 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2037
+2026-06-23 00:13:53.080 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2037
+2026-06-23 00:13:57.408 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2037
+2026-06-23 00:14:02.477 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2037
+2026-06-23 00:14:07.620 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2037
+2026-06-23 00:14:12.721 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2037
+2026-06-23 00:14:16.529 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2037
+2026-06-23 00:14:18.253 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2037
+2026-06-23 00:14:24.260 [warning] [Decorations] CAPPING events from decorations provider vscode.git 2037
+2026-06-23 00:14:27.542 [info] Extension host terminating: received terminate message from renderer
+2026-06-23 00:14:27.542 [info] Lock '/home/usuario/.vscode-server/data/User/workspaceStorage/e0d8014be3e4e6ab76afd4bc102cbab0/vscode.lock': Marking the lockfile as scheduled to be released in 6000 ms.
+2026-06-23 00:14:27.731 [info] Extension host with pid 4821 exiting with code 0

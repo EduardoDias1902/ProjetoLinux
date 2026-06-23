@@ -193,3 +193,53 @@
     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1611:16)
 2026-06-22 23:49:26.079 [error] Error: connect ECONNREFUSED 127.0.0.1:3000
     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1611:16)
+2026-06-23 00:11:36.814 [info] Getting Manifest... github.copilot
+2026-06-23 00:11:36.815 [info] Getting Manifest... github.copilot-chat
+2026-06-23 00:11:37.222 [info] Installing extension: github.copilot {"productVersion":{"version":"1.125.1","date":"2026-06-19T08:53:41.685Z"},"pinned":false,"operation":3,"isApplicationScoped":false,"donotVerifySignature":false,"context":{"clientTargetPlatform":"win32-x64"},"profileLocation":{"$mid":1,"fsPath":"/home/usuario/.vscode-server/extensions/extensions.json","external":"file:///home/usuario/.vscode-server/extensions/extensions.json","path":"/home/usuario/.vscode-server/extensions/extensions.json","scheme":"file"}}
+2026-06-23 00:11:37.285 [info] Installing extension: github.copilot-chat {"productVersion":{"version":"1.125.1","date":"2026-06-19T08:53:41.685Z"},"pinned":false,"operation":3,"isApplicationScoped":false,"donotVerifySignature":false,"context":{"clientTargetPlatform":"win32-x64"},"profileLocation":{"$mid":1,"fsPath":"/home/usuario/.vscode-server/extensions/extensions.json","external":"file:///home/usuario/.vscode-server/extensions/extensions.json","path":"/home/usuario/.vscode-server/extensions/extensions.json","scheme":"file"}}
+2026-06-23 00:11:37.443 [error] [/home/usuario/.vscode-server/extensions/github.copilot-1.388.0]: Extension is not compatible with Code 1.100.2. Extension requires: ^1.103.0.
+2026-06-23 00:11:37.449 [error] [/home/usuario/.vscode-server/extensions/github.copilot-chat-0.48.1]: Extension is not compatible with Code 1.100.2. Extension requires: ^1.120.0.
+2026-06-23 00:11:37.451 [error] Error while installing the extension github.copilot-chat Cannot read the extension from /home/usuario/.vscode-server/extensions/github.copilot-chat-0.48.1 file:///home/usuario/.vscode-server/extensions/extensions.json
+2026-06-23 00:11:37.524 [info] Getting Manifest... github.copilot-chat
+2026-06-23 00:11:37.658 [error] [/home/usuario/.vscode-server/extensions/github.copilot-1.388.0]: Extension is not compatible with Code 1.100.2. Extension requires: ^1.103.0.
+2026-06-23 00:11:37.664 [error] [/home/usuario/.vscode-server/extensions/github.copilot-chat-0.48.1]: Extension is not compatible with Code 1.100.2. Extension requires: ^1.120.0.
+2026-06-23 00:11:37.665 [error] Error while installing the extension github.copilot Cannot read the extension from /home/usuario/.vscode-server/extensions/github.copilot-1.388.0 file:///home/usuario/.vscode-server/extensions/extensions.json
+2026-06-23 00:14:27.541 [info] [<unknown>][53d2bd3e][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.
+2026-06-23 00:14:27.910 [info] [<unknown>][8ab0cf54][ExtensionHostConnection] <4821> Extension Host Process exited with code: 0, signal: null.
+2026-06-23 00:14:27.910 [info] Last EH closed, waiting before shutting down
+2026-06-23 00:14:50.009 [warning] No ptyHost heartbeat after 6 seconds
+2026-06-23 00:14:53.084 [info] [<unknown>][de6ca2d0][ManagementConnection] New connection established.
+2026-06-23 00:14:53.102 [info] [<unknown>][2f9c6988][ExtensionHostConnection] New connection established.
+2026-06-23 00:14:53.109 [info] [<unknown>][2f9c6988][ExtensionHostConnection] <15266> Launched Extension Host Process.
+2026-06-23 00:14:53.307 [error] [/home/usuario/.vscode-server/extensions/github.copilot-1.388.0]: Extension is not compatible with Code 1.100.2. Extension requires: ^1.103.0.
+2026-06-23 00:14:53.353 [error] [/home/usuario/.vscode-server/extensions/github.copilot-chat-0.48.1]: Extension is not compatible with Code 1.100.2. Extension requires: ^1.120.0.
+2026-06-23 00:14:53.558 [error] [/home/usuario/.vscode-server/extensions/github.copilot-1.388.0]: Extension is not compatible with Code 1.100.2. Extension requires: ^1.103.0.
+2026-06-23 00:14:53.614 [error] [/home/usuario/.vscode-server/extensions/github.copilot-1.388.0]: Extension is not compatible with Code 1.100.2. Extension requires: ^1.103.0.
+2026-06-23 00:14:53.632 [error] [/home/usuario/.vscode-server/extensions/github.copilot-chat-0.48.1]: Extension is not compatible with Code 1.100.2. Extension requires: ^1.120.0.
+2026-06-23 00:14:53.639 [error] [/home/usuario/.vscode-server/extensions/github.copilot-chat-0.48.1]: Extension is not compatible with Code 1.100.2. Extension requires: ^1.120.0.
+2026-06-23 00:14:54.088 [error] [/home/usuario/.vscode-server/extensions/github.copilot-1.388.0]: Extension is not compatible with Code 1.100.2. Extension requires: ^1.103.0.
+2026-06-23 00:14:54.110 [error] [/home/usuario/.vscode-server/extensions/github.copilot-chat-0.48.1]: Extension is not compatible with Code 1.100.2. Extension requires: ^1.120.0.
+2026-06-23 00:14:54.380 [error] [/home/usuario/.vscode-server/extensions/github.copilot-1.388.0]: Extension is not compatible with Code 1.100.2. Extension requires: ^1.103.0.
+2026-06-23 00:14:54.395 [error] [/home/usuario/.vscode-server/extensions/github.copilot-chat-0.48.1]: Extension is not compatible with Code 1.100.2. Extension requires: ^1.120.0.
+2026-06-23 00:14:54.681 [error] [/home/usuario/.vscode-server/extensions/github.copilot-1.388.0]: Extension is not compatible with Code 1.100.2. Extension requires: ^1.103.0.
+2026-06-23 00:14:54.687 [error] [/home/usuario/.vscode-server/extensions/github.copilot-chat-0.48.1]: Extension is not compatible with Code 1.100.2. Extension requires: ^1.120.0.
+2026-06-23 00:14:54.950 [error] [/home/usuario/.vscode-server/extensions/github.copilot-1.388.0]: Extension is not compatible with Code 1.100.2. Extension requires: ^1.103.0.
+2026-06-23 00:14:54.973 [error] [/home/usuario/.vscode-server/extensions/github.copilot-chat-0.48.1]: Extension is not compatible with Code 1.100.2. Extension requires: ^1.120.0.
+2026-06-23 00:14:55.081 [error] [/home/usuario/.vscode-server/extensions/github.copilot-1.388.0]: Extension is not compatible with Code 1.100.2. Extension requires: ^1.103.0.
+2026-06-23 00:14:55.134 [error] [/home/usuario/.vscode-server/extensions/github.copilot-chat-0.48.1]: Extension is not compatible with Code 1.100.2. Extension requires: ^1.120.0.
+2026-06-23 00:14:55.226 [error] [/home/usuario/.vscode-server/extensions/github.copilot-1.388.0]: Extension is not compatible with Code 1.100.2. Extension requires: ^1.103.0.
+2026-06-23 00:14:55.229 [error] [/home/usuario/.vscode-server/extensions/github.copilot-chat-0.48.1]: Extension is not compatible with Code 1.100.2. Extension requires: ^1.120.0.
+2026-06-23 00:14:55.372 [error] [/home/usuario/.vscode-server/extensions/github.copilot-1.388.0]: Extension is not compatible with Code 1.100.2. Extension requires: ^1.103.0.
+2026-06-23 00:14:55.388 [error] [/home/usuario/.vscode-server/extensions/github.copilot-chat-0.48.1]: Extension is not compatible with Code 1.100.2. Extension requires: ^1.120.0.
+2026-06-23 00:15:05.171 [info] Getting Manifest... github.copilot
+2026-06-23 00:15:05.172 [info] Getting Manifest... github.copilot-chat
+2026-06-23 00:15:09.214 [info] Installing extension: github.copilot {"productVersion":{"version":"1.125.1","date":"2026-06-19T08:53:41.685Z"},"pinned":false,"operation":3,"isApplicationScoped":false,"donotVerifySignature":false,"context":{"clientTargetPlatform":"win32-x64"},"profileLocation":{"$mid":1,"fsPath":"/home/usuario/.vscode-server/extensions/extensions.json","external":"file:///home/usuario/.vscode-server/extensions/extensions.json","path":"/home/usuario/.vscode-server/extensions/extensions.json","scheme":"file"}}
+2026-06-23 00:15:09.385 [info] Installing extension: github.copilot-chat {"productVersion":{"version":"1.125.1","date":"2026-06-19T08:53:41.685Z"},"pinned":false,"operation":3,"isApplicationScoped":false,"donotVerifySignature":false,"context":{"clientTargetPlatform":"win32-x64"},"profileLocation":{"$mid":1,"fsPath":"/home/usuario/.vscode-server/extensions/extensions.json","external":"file:///home/usuario/.vscode-server/extensions/extensions.json","path":"/home/usuario/.vscode-server/extensions/extensions.json","scheme":"file"}}
+2026-06-23 00:15:09.416 [error] [/home/usuario/.vscode-server/extensions/github.copilot-1.388.0]: Extension is not compatible with Code 1.100.2. Extension requires: ^1.103.0.
+2026-06-23 00:15:09.418 [error] [/home/usuario/.vscode-server/extensions/github.copilot-chat-0.48.1]: Extension is not compatible with Code 1.100.2. Extension requires: ^1.120.0.
+2026-06-23 00:15:09.419 [error] Error while installing the extension github.copilot-chat Cannot read the extension from /home/usuario/.vscode-server/extensions/github.copilot-chat-0.48.1 file:///home/usuario/.vscode-server/extensions/extensions.json
+2026-06-23 00:15:09.538 [info] Getting Manifest... github.copilot-chat
+2026-06-23 00:15:09.884 [error] [/home/usuario/.vscode-server/extensions/github.copilot-1.388.0]: Extension is not compatible with Code 1.100.2. Extension requires: ^1.103.0.
+2026-06-23 00:15:09.889 [error] [/home/usuario/.vscode-server/extensions/github.copilot-chat-0.48.1]: Extension is not compatible with Code 1.100.2. Extension requires: ^1.120.0.
+2026-06-23 00:15:09.889 [error] Error while installing the extension github.copilot Cannot read the extension from /home/usuario/.vscode-server/extensions/github.copilot-1.388.0 file:///home/usuario/.vscode-server/extensions/extensions.json
+2026-06-23 00:19:28.074 [info] New EH opened, aborting shutdown

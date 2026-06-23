@@ -1,1 +1,2 @@
 2026-06-22 21:32:44.548 [info] Log level: Info
+2026-06-23 00:11:31.274 [warning] [GitHubBranchProtectionProvider][updateRepositoryBranchProtection] Failed to update repository branch protection: Bad credentials
